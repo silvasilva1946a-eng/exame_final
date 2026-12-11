@@ -1,0 +1,27 @@
+PATITAS - SITIO WEB ESTATICO
+
+ESTE PROYECTO YA NO NECESITA FLASK, PYTHON, BAT NI SERVIDOR.
+
+COMO ABRIR:
+1. Extrae el ZIP completo en una carpeta.
+2. Abre la carpeta "patitas_clinica_veterinaria".
+3. Da doble clic en "index.html".
+4. Usa el menú para navegar entre Inicio, Servicios, Nosotros y Contacto.
+
+ARCHIVOS:
+- index.html: página principal.
+- servicios.html: página de servicios.
+- nosotros.html: información de la clínica.
+- contacto.html: datos y formas de contacto.
+- css/style.css: estilos del sitio.
+- js/main.js: menú móvil.
+
+PERSONALIZACION:
+El nombre "Patitas" es un nombre de ejemplo.
+Sustituye los textos entre corchetes por los datos reales de la clínica.
+En contacto.html, cambia también los enlaces tel:+0000000000 y mailto:correo@ejemplo.com.
+Edita los servicios para mostrar únicamente los que la clínica realmente ofrece.
+
+NOTA:
+Los archivos se conectan mediante rutas relativas. Mantén la carpeta css y js junto a los archivos HTML.
+No abras los HTML directamente desde dentro del ZIP; primero extrae todo el contenido.
